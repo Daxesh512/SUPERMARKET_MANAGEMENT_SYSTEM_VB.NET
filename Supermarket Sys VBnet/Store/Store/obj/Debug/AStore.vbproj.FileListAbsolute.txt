@@ -1,0 +1,57 @@
+C:\Users\Acer\Documents\Visual Studio 2012\Projects\Store\Store\bin\Debug\Store.exe.config
+C:\Users\Acer\Documents\Visual Studio 2012\Projects\Store\Store\obj\Debug\Store.exe
+C:\Users\Acer\Documents\Visual Studio 2012\Projects\Store\Store\obj\Debug\Store.xml
+C:\Users\Acer\Documents\Visual Studio 2012\Projects\Store\Store\obj\Debug\Store.pdb
+C:\Users\Acer\Documents\Visual Studio 2012\Projects\Store\Store\bin\Debug\Store.exe
+C:\Users\Acer\Documents\Visual Studio 2012\Projects\Store\Store\bin\Debug\Store.pdb
+C:\Users\Acer\Documents\Visual Studio 2012\Projects\Store\Store\bin\Debug\Store.xml
+C:\Users\Acer\Documents\Visual Studio 2012\Projects\Store\Store\obj\Debug\Store.af1.resources
+C:\Users\Acer\Documents\Visual Studio 2012\Projects\Store\Store\obj\Debug\Store.af2.resources
+C:\Users\Acer\Documents\Visual Studio 2012\Projects\Store\Store\obj\Debug\Store.af3.resources
+C:\Users\Acer\Documents\Visual Studio 2012\Projects\Store\Store\obj\Debug\Store.LoginForm1.resources
+C:\Users\Acer\Documents\Visual Studio 2012\Projects\Store\Store\obj\Debug\Store.Resources.resources
+C:\Users\Acer\Documents\Visual Studio 2012\Projects\Store\Store\obj\Debug\AStore.vbproj.GenerateResource.Cache
+C:\Users\Acer\documents\visual studio 2012\Projects\Store\Store\obj\Debug\Store.user.resources
+C:\Users\Acer\documents\visual studio 2012\Projects\Store\Store\obj\Debug\Store.sell.resources
+C:\Users\Acer\documents\visual studio 2012\Projects\Store\Store\obj\Debug\Store.print.resources
+C:\Users\Acer\documents\visual studio 2012\Projects\Store\Store\obj\Debug\AStore.vbprojResolveAssemblyReference.cache
+F:\Sem.4\VB.net Trials\New folder\Store\Store\bin\Debug\Store.exe.config
+F:\Sem.4\VB.net Trials\New folder\Store\Store\bin\Debug\Store.exe
+F:\Sem.4\VB.net Trials\New folder\Store\Store\bin\Debug\Store.pdb
+F:\Sem.4\VB.net Trials\New folder\Store\Store\bin\Debug\Store.xml
+F:\Sem.4\VB.net Trials\New folder\Store\Store\bin\Debug\Microsoft.VisualBasic.PowerPacks.Vs.dll
+F:\Sem.4\VB.net Trials\New folder\Store\Store\bin\Debug\Microsoft.VisualBasic.PowerPacks.Vs.xml
+F:\Sem.4\VB.net Trials\New folder\Store\Store\obj\Debug\AStore.vbprojResolveAssemblyReference.cache
+F:\Sem.4\VB.net Trials\New folder\Store\Store\obj\Debug\Store.af1.resources
+F:\Sem.4\VB.net Trials\New folder\Store\Store\obj\Debug\Store.af2.resources
+F:\Sem.4\VB.net Trials\New folder\Store\Store\obj\Debug\Store.af3.resources
+F:\Sem.4\VB.net Trials\New folder\Store\Store\obj\Debug\Store.LoginForm1.resources
+F:\Sem.4\VB.net Trials\New folder\Store\Store\obj\Debug\Store.Resources.resources
+F:\Sem.4\VB.net Trials\New folder\Store\Store\obj\Debug\Store.print.resources
+F:\Sem.4\VB.net Trials\New folder\Store\Store\obj\Debug\Store.sell.resources
+F:\Sem.4\VB.net Trials\New folder\Store\Store\obj\Debug\Store.user.resources
+F:\Sem.4\VB.net Trials\New folder\Store\Store\obj\Debug\AStore.vbproj.GenerateResource.Cache
+F:\Sem.4\VB.net Trials\New folder\Store\Store\obj\Debug\AStore.vbproj.CoreCompileInputs.cache
+F:\Sem.4\VB.net Trials\New folder\Store\Store\obj\Debug\Store.exe
+F:\Sem.4\VB.net Trials\New folder\Store\Store\obj\Debug\Store.xml
+F:\Sem.4\VB.net Trials\New folder\Store\Store\obj\Debug\Store.pdb
+F:\Sem.4\extra vs code\Supermarket Sys VBnet\Store\Store\bin\Debug\Store.exe.config
+F:\Sem.4\extra vs code\Supermarket Sys VBnet\Store\Store\bin\Debug\Store.exe
+F:\Sem.4\extra vs code\Supermarket Sys VBnet\Store\Store\bin\Debug\Store.pdb
+F:\Sem.4\extra vs code\Supermarket Sys VBnet\Store\Store\bin\Debug\Store.xml
+F:\Sem.4\extra vs code\Supermarket Sys VBnet\Store\Store\bin\Debug\Microsoft.VisualBasic.PowerPacks.Vs.dll
+F:\Sem.4\extra vs code\Supermarket Sys VBnet\Store\Store\bin\Debug\Microsoft.VisualBasic.PowerPacks.Vs.xml
+F:\Sem.4\extra vs code\Supermarket Sys VBnet\Store\Store\obj\Debug\AStore.vbprojResolveAssemblyReference.cache
+F:\Sem.4\extra vs code\Supermarket Sys VBnet\Store\Store\obj\Debug\Store.af1.resources
+F:\Sem.4\extra vs code\Supermarket Sys VBnet\Store\Store\obj\Debug\Store.af2.resources
+F:\Sem.4\extra vs code\Supermarket Sys VBnet\Store\Store\obj\Debug\Store.af3.resources
+F:\Sem.4\extra vs code\Supermarket Sys VBnet\Store\Store\obj\Debug\Store.LoginForm1.resources
+F:\Sem.4\extra vs code\Supermarket Sys VBnet\Store\Store\obj\Debug\Store.Resources.resources
+F:\Sem.4\extra vs code\Supermarket Sys VBnet\Store\Store\obj\Debug\Store.print.resources
+F:\Sem.4\extra vs code\Supermarket Sys VBnet\Store\Store\obj\Debug\Store.sell.resources
+F:\Sem.4\extra vs code\Supermarket Sys VBnet\Store\Store\obj\Debug\Store.user.resources
+F:\Sem.4\extra vs code\Supermarket Sys VBnet\Store\Store\obj\Debug\AStore.vbproj.GenerateResource.Cache
+F:\Sem.4\extra vs code\Supermarket Sys VBnet\Store\Store\obj\Debug\AStore.vbproj.CoreCompileInputs.cache
+F:\Sem.4\extra vs code\Supermarket Sys VBnet\Store\Store\obj\Debug\Store.exe
+F:\Sem.4\extra vs code\Supermarket Sys VBnet\Store\Store\obj\Debug\Store.xml
+F:\Sem.4\extra vs code\Supermarket Sys VBnet\Store\Store\obj\Debug\Store.pdb

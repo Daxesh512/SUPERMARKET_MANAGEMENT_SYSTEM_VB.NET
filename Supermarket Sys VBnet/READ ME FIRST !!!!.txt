@@ -1,0 +1,31 @@
+SUPERMARKET MANAGEMENT SYSTEM
+
+==ADMIN 
+Username : code
+
+Password : projects
+
+==USER
+Username : harry
+
+Password : harry
+
+BEFORE RUNNING PLEASE SET DATABASE DIRECTORY WHICH IS INSIDE 
+\Supermarket VB.NET\Supermarket Sys VBnet\products.mdf
+
+-> Current Directory is " F:\Sem.4\extra vs code\Supermarket VB.NET\Supermarket Sys VBnet\products.mdf "
+DON'T FORGET TO CHANGE IT OTHER WISE THE SYSTEM WILL DISPLAY ERROR.
+
+
+***** IF YOU FIND ANY ERRORS OR ANY PROBLEMS RELATED THIS PROGRAM, FEEL FREE TO CONTACT US *****  
+
+
+***** LEAVE A COMMENT IF YOU LOVED OUR WORK *****
+
+
+***** FOR MORE PROJECTS :- https://code-projects.org/c/project/ *****
+
+
+
+
+THANK YOU FOR DOWNLOADING :) 
